@@ -3724,5 +3724,41 @@
     "imdb_id": "tt0037603",
     "title": "The Clock Watcher",
     "poster": "https://m.media-amazon.com/images/M/MV5BOTEyMjU5ZTUtNTk2OC00Njk3LTgyNTgtMDFmMmM4ODQzYTczXkEyXkFqcGc@._V1_.jpg"
+  },
+  "imdb_movie:beach house:1977": {
+    "type": "movie",
+    "imdb_id": "tt0075815",
+    "title": "Beach House",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTMxMjA3ZmYtNzFjNS00NzUxLThmMWQtMjQ2YmRiMDg0NGMwXkEyXkFqcGc@._V1_.jpg"
+  },
+  "imdb_movie:sample:": {
+    "type": "movie",
+    "imdb_id": "tt0177195",
+    "title": "Sample People",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjI1NzA2OTgyN15BMl5BanBnXkFtZTgwMjc2NDgwMzE@._V1_.jpg"
+  },
+  "imdb_movie:maitresse:1976": {
+    "type": "movie",
+    "imdb_id": "tt0074883",
+    "title": "Mistress",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDUxMDEyODAtYTgxMy00ZWQzLTk4NTgtMjZhMWM2YmJmODEwXkEyXkFqcGc@._V1_.jpg"
+  },
+  "imdb_movie:bikini summer 3 south beach heat:1997": {
+    "type": "movie",
+    "imdb_id": "tt0118720",
+    "title": "Bikini Summer III: South Beach Heat",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDYwY2EyMTktMDA3MC00MmQ1LWFkNTMtNTUyYzhjZWNmYTgzXkEyXkFqcGc@._V1_.jpg"
+  },
+  "imdb_movie:bikini summer:1991": {
+    "type": "movie",
+    "imdb_id": "tt0101449",
+    "title": "Bikini Summer",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2EzZGMzYmYtNzQ0OS00MDMxLWExNTUtY2MyNTZjNWQyMGEwXkEyXkFqcGc@._V1_.jpg"
+  },
+  "imdb_movie:bikini summer 2:1992": {
+    "type": "movie",
+    "imdb_id": "tt0101449",
+    "title": "Bikini Summer",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2EzZGMzYmYtNzQ0OS00MDMxLWExNTUtY2MyNTZjNWQyMGEwXkEyXkFqcGc@._V1_.jpg"
   }
 }
