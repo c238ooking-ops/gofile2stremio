@@ -3766,5 +3766,11 @@
     "imdb_id": "tt21357150",
     "title": "Avengers: Doomsday",
     "poster": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg"
+  },
+  "imdb_movie:ramayana:2026": {
+    "type": "movie",
+    "imdb_id": "tt27988879",
+    "title": "Ramayana",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWE4NWVmZjItN2Y0ZC00YmMzLThhNWEtM2VkZjA3MmFlNjdmXkEyXkFqcGc@._V1_.jpg"
   }
 }
