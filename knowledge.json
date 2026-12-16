@@ -3760,5 +3760,11 @@
     "imdb_id": "tt0101449",
     "title": "Bikini Summer",
     "poster": "https://m.media-amazon.com/images/M/MV5BY2EzZGMzYmYtNzQ0OS00MDMxLWExNTUtY2MyNTZjNWQyMGEwXkEyXkFqcGc@._V1_.jpg"
+  },
+  "imdb_movie:avengers doomsday:2026": {
+    "type": "movie",
+    "imdb_id": "tt21357150",
+    "title": "Avengers: Doomsday",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg"
   }
 }
