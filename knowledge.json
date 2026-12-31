@@ -3772,5 +3772,17 @@
     "imdb_id": "tt27988879",
     "title": "Ramayana",
     "poster": "https://m.media-amazon.com/images/M/MV5BYWE4NWVmZjItN2Y0ZC00YmMzLThhNWEtM2VkZjA3MmFlNjdmXkEyXkFqcGc@._V1_.jpg"
+  },
+  "imdb_movie:avengers doomsday br 1080:": {
+    "type": "movie",
+    "imdb_id": "gf:ea502f09-6eaf-43ad-8423-a913ac36944f",
+    "title": "Avengers Doomsday BR 1080",
+    "poster": ""
+  },
+  "imdb_movie:pathaan:2023": {
+    "type": "movie",
+    "imdb_id": "tt12844910",
+    "title": "Pathaan",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDdkNTY1MDQtY2I5MC00OTFlLTg5OWQtZWE2YzE5NWFiMDgzXkEyXkFqcGc@._V1_.jpg"
   }
 }
